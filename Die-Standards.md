@@ -36,4 +36,5 @@ würde beim Aufruf von ``https://deineseite.tdl/testcontroller/blabla`` versuche
 
 In einem View hat man zugriff auf alle Helper / Classes etc. 
 
-**Ein index muss es immer geben** allerdings kann man da auch einfach die Redirect Funktion nutzen zu einem Anderen Controller oder aber das Index als Landing Page nutzen mit Links zu den Anderen Funktionen im Controller oder man nutzt eine Sidebar etc..
+**Ein index muss es immer geben** 
+- allerdings kann man da auch einfach die Redirect Funktion nutzen zu einem Anderen Controller oder aber das Index als Landing Page nutzen mit Links zu den Anderen Funktionen im Controller oder man nutzt eine Sidebar etc..
