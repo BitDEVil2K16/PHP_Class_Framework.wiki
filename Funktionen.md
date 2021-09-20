@@ -21,7 +21,7 @@ Base Url ist ein Helper und somit kann die einfach verwendet werden
 //Dies würde die Main Url ausgeben https://meineurld.tdl
 
 <?= BaseUrl('meineclass') ?> oder auch <?= BaseUrl('meineclass/index') ?>
-//Dies würde die Main Url ausgeben https://meineurld.tdl/meineclass oder https://meineurld.tdl/meineclass/index
+//Dies würde die Url ausgeben https://meineurld.tdl/meineclass oder https://meineurld.tdl/meineclass/index
 
 /*
 eine etwas schwachsinnige otion ist dort urls zu hinterlegen 
@@ -29,5 +29,5 @@ was aber im eifer des gefechts passieren kann.
 So ne art fallback Option
 */
 <?= BaseUrl('https://meineandereurl.tdl') ?>
-//Dies würde die Main Url ausgeben https://meineandereurl.tdl
+//Dies würde die Url ausgeben https://meineandereurl.tdl
 ```
