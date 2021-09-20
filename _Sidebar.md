@@ -1,3 +1,3 @@
 * [Home](https://github.com/BitDEVil2K16/PHP_Class_Framework/wiki)
-* Standards ( controller/view )
+* [Standards](/Die-Standards) ( controller/view )
 * Funktionen
