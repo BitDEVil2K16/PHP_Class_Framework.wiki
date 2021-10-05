@@ -39,7 +39,6 @@ Base Url ist ein Helper und somit kann die einfach verwendet werden
     // und damit im gesamten System nutzbar machen
     <?= $this->anjascript->higlightjs('github-dark-dimmed') ?>
     // Der Paramater 'github-dark-dimmed' bezeichnet den zu verwendenen Skin alle Skins/Styles sind hier zu finden
-    [Styles](https://github.com/BitDEVil2K16/PHP_Class_Framework/tree/main/plugins/highlightjs/styles)
     // Die zusatz angabe ist der Skin der genutzt werden soll für HiglightJs
     // Weitere angaben sind auch bei Jquery und Co verfügbar
     // Da ist es bei JqueryUi nur minimal anders es würde die version und skin benötigen
@@ -47,3 +46,4 @@ Base Url ist ein Helper und somit kann die einfach verwendet werden
     <?= $this->anjascript->jQuery('3.6.0') ?>
     <?= $this->anjascript->jQueryUi('1.12.1','sunny') ?>
 ```
+[higlightjs Styles](https://github.com/BitDEVil2K16/PHP_Class_Framework/tree/main/plugins/highlightjs/styles)
