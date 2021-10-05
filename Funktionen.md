@@ -38,7 +38,6 @@ Base Url ist ein Helper und somit kann die einfach verwendet werden
     // Würde Jquery und jQueryUi in der Heute Aktuellsten Version verlinken 
     // und damit im gesamten System nutzbar machen
     <?= $this->anjascript->higlightjs('github-dark-dimmed') ?>
-    // Der Paramater 'github-dark-dimmed' bezeichnet den zu verwendenen Skin alle Skins/Styles sind hier zu finden
     // Die zusatz angabe ist der Skin der genutzt werden soll für HiglightJs
     // Weitere angaben sind auch bei Jquery und Co verfügbar
     // Da ist es bei JqueryUi nur minimal anders es würde die version und skin benötigen
