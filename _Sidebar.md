@@ -1,6 +1,6 @@
 # Menü
 * [Home](https://github.com/BitDEVil2K16/PHP_Class_Framework/wiki)
-* [Standrds][Die-Standards]
+* [Standards][Die-Standards]
 * [Funktionen][functions]
 
 
